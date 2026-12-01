@@ -22,8 +22,8 @@ export default function SiteFooter() {
               Woven Logic Studio
             </Link>
             <p className="mt-4 max-w-md leading-relaxed text-sand-200">
-              An independent problem-solving practice for things that don’t
-              have obvious answers.
+              An independent studio exploring problems, possibilities and
+              creative solutions.
             </p>
           </div>
 
